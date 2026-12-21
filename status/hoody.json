@@ -1,10 +1,12 @@
 {
-  "checked_at": "2026-12-21T15:24:53Z",
+  "checked_at": "2026-12-21T22:42:11Z",
   "ok": true,
   "step": "poll",
   "claimed": false,
   "note": "setup requested, no computer yet",
   "free_tier": {
+    "free_eligible": true,
+    "free_ineligibility_reason": null,
     "gate_enabled": false,
     "unlocked": false,
     "has_free_server": false,
@@ -45,6 +47,8 @@
     }
   },
   "free_tier_after": {
+    "free_eligible": true,
+    "free_ineligibility_reason": null,
     "gate_enabled": false,
     "unlocked": false,
     "has_free_server": false,
