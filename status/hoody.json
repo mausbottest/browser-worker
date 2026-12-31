@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T05:28:59Z",
+  "checked_at": "2026-12-31T13:25:31Z",
   "ok": true,
   "step": "poll",
   "claimed": false,
@@ -7,6 +7,7 @@
   "free_tier": {
     "free_eligible": true,
     "free_ineligibility_reason": null,
+    "free_ineligibility_detail": null,
     "gate_enabled": false,
     "unlocked": false,
     "has_free_server": false,
@@ -49,6 +50,7 @@
   "free_tier_after": {
     "free_eligible": true,
     "free_ineligibility_reason": null,
+    "free_ineligibility_detail": null,
     "gate_enabled": false,
     "unlocked": false,
     "has_free_server": false,
